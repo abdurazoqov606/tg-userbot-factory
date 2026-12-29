@@ -9,7 +9,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "9268503477:AAEgumOj9dlPTlYW3-azhNEe3MGTa1vg2
 OWNER_ID = int(os.getenv("OWNER_ID", "8426582765"))
 SESSION_STRING = os.getenv(
     "SESSION_STRING",
-    "1ApWapzMBu0I2SiR7AljkqQcJSvbsRmgv5FkagyN-MEy_fvFlKYwBn6mF1gSjvpnf1pvny99QQnaJ_ao938iKAngagnIxYQBoXLimSiApDSAW6updQedIOV_u5J9etunFhEQP20bUctZ18m6ybKC1u_bHBZVhoIs6NRgTU5N3aFemFnM-QJr1AYONvAYerErMsAMEnJ64uIkf3Vk9qMpsgvc3L-jZMEuDv71SsJEpTTTdUrW4WyuJJu_dXXIdGMXZNtL-j-aCYTfb3tIQzUD0RRIn7Lt3sorFypcsYv5U-AEAvCPx-OT3tYLtL8uOeY-bSryDbr9wM-INnRF0DtjBvif9YtiszCU=",
+    "",
 )
 DATA_DIR = os.getenv("DATA_DIR", ".")
 PORT = int(os.getenv("PORT", "10000"))
